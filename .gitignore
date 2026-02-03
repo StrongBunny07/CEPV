@@ -1,0 +1,122 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Django
+*.log
+local_settings.py
+media/
+staticfiles/
+*.pot
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# React / Build
+/web-frontend/build
+/web-frontend/.env.local
+/web-frontend/.env.development.local
+/web-frontend/.env.test.local
+/web-frontend/.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# PyCharm
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyQt
+*.pyc
+*.pyo
+
+# Backup files
+*.bak
+*~
+
+# Secrets
+secrets.json
+*.pem
+*.key
+
+# Desktop App Build
+/desktop-app/build/
+/desktop-app/dist/
+*.spec
+
+# Production builds
+*.exe
+*.app
+*.dmg
+*.deb
+*.rpm
+
+# Test data (optional - remove if you want to commit sample data)
+# sample_equipment_data.csv
+
+# Compiled Python files
+*.pyc
+*.pyo
+
+# Windows specific
+desktop.ini
+$RECYCLE.BIN/
